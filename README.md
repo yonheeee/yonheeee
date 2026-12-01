@@ -4,7 +4,6 @@
 
 [![Blog](https://img.shields.io/badge/Blog-03C75A?style=flat-square&logo=naver&logoColor=white)](https://blog.naver.com/nobrake0706)
 [![Email](https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:nobrake0706@naver.com)
-[![Resume](https://img.shields.io/badge/Resume-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yonheeee/Resume)
 
 </div>
 
